@@ -51626,6 +51626,131 @@
           "note": "server proxy; V1 browser remains authoritative"
         }
       }
+    },
+    {
+      "time": 1798515833865,
+      "zones": {
+        "cl_c": {
+          "name": "Chile central",
+          "score_proxy": 31.9,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 49.6,
+          "rate_ratio": 6.0,
+          "source_proxy": 0.0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "cl_n": {
+          "name": "Chile norte",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0.0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "pe_s": {
+          "name": "Perú sur",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0.0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "pe_c": {
+          "name": "Perú central",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "pe_n": {
+          "name": "Perú norte",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "ec_s": {
+          "name": "Ecuador sur · Golfo/El Oro",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "ec_az": {
+          "name": "Ecuador · Azuay/intraslab",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "ec_c": {
+          "name": "Ecuador centro · Manabí",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "ec_n": {
+          "name": "Ecuador norte · Esmeraldas",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "co_p": {
+          "name": "Colombia Pacífico · Nariño/Cauca",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "co_ch": {
+          "name": "Colombia · Chocó",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        },
+        "ven": {
+          "name": "Venezuela costera",
+          "score_proxy": 0.0,
+          "level_proxy": "BAJA",
+          "coverage": 70,
+          "ids_proxy": 0,
+          "rate_ratio": 0.0,
+          "source_proxy": 0,
+          "note": "server proxy; V1 browser remains authoritative"
+        }
+      }
     }
   ],
   "learning_policy": "Observe, validate and recommend only. Never modify V1 weights, thresholds or alerts automatically.",
@@ -66464,13 +66589,42 @@
         4.5,
         6.0
       ],
-      "status": "pending",
+      "status": "noResponse",
       "hits": [],
       "track": "antipodal-observation-m4-v3",
       "registered_at": 1798335409901,
       "retrospective": true,
       "source_group": "4-5",
-      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast"
+      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast",
+      "target_results": [
+        {
+          "target": 3.0,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 3.5,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 4.0,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 4.5,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 6.0,
+          "hits": [],
+          "status": "noResponse"
+        }
+      ],
+      "evaluated": 1798515833865,
+      "aggregate_rule": "any_registered_target"
     },
     {
       "key": "us7000u8kr|ec_n|24",
@@ -66557,13 +66711,42 @@
         4.5,
         6.0
       ],
-      "status": "pending",
+      "status": "noResponse",
       "hits": [],
       "track": "antipodal-observation-m4-v3",
       "registered_at": 1798335409901,
       "retrospective": true,
       "source_group": "4-5",
-      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast"
+      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast",
+      "target_results": [
+        {
+          "target": 3.0,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 3.5,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 4.0,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 4.5,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 6.0,
+          "hits": [],
+          "status": "noResponse"
+        }
+      ],
+      "evaluated": 1798515833865,
+      "aggregate_rule": "any_registered_target"
     },
     {
       "key": "us7000u8kr|co_p|24",
@@ -66650,13 +66833,42 @@
         4.5,
         6.0
       ],
-      "status": "pending",
+      "status": "noResponse",
       "hits": [],
       "track": "antipodal-observation-m4-v3",
       "registered_at": 1798335409901,
       "retrospective": true,
       "source_group": "4-5",
-      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast"
+      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast",
+      "target_results": [
+        {
+          "target": 3.0,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 3.5,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 4.0,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 4.5,
+          "hits": [],
+          "status": "noResponse"
+        },
+        {
+          "target": 6.0,
+          "hits": [],
+          "status": "noResponse"
+        }
+      ],
+      "evaluated": 1798515833865,
+      "aggregate_rule": "any_registered_target"
     },
     {
       "key": "us7000u8k9|cl_c|24",
@@ -66743,21 +66955,80 @@
         4.5,
         6.0
       ],
-      "status": "pending",
-      "hits": [],
+      "status": "response",
+      "hits": [
+        {
+          "id": "us7000u8z2",
+          "m": 4.5,
+          "t": 1798442465135
+        }
+      ],
       "track": "antipodal-observation-m4-v3",
       "registered_at": 1798335409901,
       "retrospective": true,
       "source_group": "4-5",
-      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast"
+      "note": "Event-origin window registered after source; retrospective association, not a prospective forecast",
+      "target_results": [
+        {
+          "target": 3.0,
+          "hits": [
+            {
+              "id": "us7000u8z2",
+              "m": 4.5,
+              "t": 1798442465135
+            }
+          ],
+          "status": "response"
+        },
+        {
+          "target": 3.5,
+          "hits": [
+            {
+              "id": "us7000u8z2",
+              "m": 4.5,
+              "t": 1798442465135
+            }
+          ],
+          "status": "response"
+        },
+        {
+          "target": 4.0,
+          "hits": [
+            {
+              "id": "us7000u8z2",
+              "m": 4.5,
+              "t": 1798442465135
+            }
+          ],
+          "status": "response"
+        },
+        {
+          "target": 4.5,
+          "hits": [
+            {
+              "id": "us7000u8z2",
+              "m": 4.5,
+              "t": 1798442465135
+            }
+          ],
+          "status": "response"
+        },
+        {
+          "target": 6.0,
+          "hits": [],
+          "status": "noResponse"
+        }
+      ],
+      "evaluated": 1798515833865,
+      "aggregate_rule": "any_registered_target"
     }
   ],
   "antipode_metrics": {
-    "pending": 5,
-    "response": 63,
-    "noResponse": 134
+    "pending": 1,
+    "response": 64,
+    "noResponse": 137
   },
-  "updated": 1798491064468,
+  "updated": 1798515833865,
   "windows": [
     {
       "version": "persistent-v2",
@@ -107491,8 +107762,15 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 0.0,
-      "status": "pending",
-      "hits": []
+      "status": "omission",
+      "hits": [
+        {
+          "id": "us7000u8z2",
+          "m": 4.5,
+          "t": 1798442465135
+        }
+      ],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107507,8 +107785,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 0.0,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107523,8 +107802,15 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 12.3,
-      "status": "pending",
-      "hits": []
+      "status": "omission",
+      "hits": [
+        {
+          "id": "us7000u8rj",
+          "m": 4.7,
+          "t": 1798342102772
+        }
+      ],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107539,8 +107825,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 12.3,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107555,8 +107842,15 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 0.0,
-      "status": "pending",
-      "hits": []
+      "status": "omission",
+      "hits": [
+        {
+          "id": "us7000u8y8",
+          "m": 4.6,
+          "t": 1798423839402
+        }
+      ],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107571,8 +107865,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 0.0,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107587,8 +107882,15 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 0.0,
-      "status": "pending",
-      "hits": []
+      "status": "omission",
+      "hits": [
+        {
+          "id": "us7000u8y8",
+          "m": 4.6,
+          "t": 1798423839402
+        }
+      ],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107603,8 +107905,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 0.0,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107619,8 +107922,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107635,8 +107939,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107651,8 +107956,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107667,8 +107973,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107683,8 +107990,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107699,8 +108007,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107715,8 +108024,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107731,8 +108041,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107747,8 +108058,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107763,8 +108075,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107779,8 +108092,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107795,8 +108109,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107811,8 +108126,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107827,8 +108143,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107843,8 +108160,9 @@
       "target": 4.5,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -107859,8 +108177,9 @@
       "target": 6.0,
       "active": false,
       "score_at_issue": 1.1,
-      "status": "pending",
-      "hits": []
+      "status": "correctNegative",
+      "hits": [],
+      "evaluated": 1798515833865
     },
     {
       "version": "persistent-v2",
@@ -109085,12 +109404,396 @@
       "score_at_issue": 0.0,
       "status": "pending",
       "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "cl_c",
+      "name": "Chile central",
+      "lat": -32,
+      "lon": -71.5,
+      "radius": 360,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 31.9,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "cl_c",
+      "name": "Chile central",
+      "lat": -32,
+      "lon": -71.5,
+      "radius": 360,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 31.9,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "cl_n",
+      "name": "Chile norte",
+      "lat": -21,
+      "lon": -70,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "cl_n",
+      "name": "Chile norte",
+      "lat": -21,
+      "lon": -70,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "pe_s",
+      "name": "Perú sur",
+      "lat": -16,
+      "lon": -72,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "pe_s",
+      "name": "Perú sur",
+      "lat": -16,
+      "lon": -72,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "pe_c",
+      "name": "Perú central",
+      "lat": -11.5,
+      "lon": -76,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "pe_c",
+      "name": "Perú central",
+      "lat": -11.5,
+      "lon": -76,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "pe_n",
+      "name": "Perú norte",
+      "lat": -6,
+      "lon": -80,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "pe_n",
+      "name": "Perú norte",
+      "lat": -6,
+      "lon": -80,
+      "radius": 430,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_s",
+      "name": "Ecuador sur · Golfo/El Oro",
+      "lat": -3.2,
+      "lon": -80.4,
+      "radius": 360,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_s",
+      "name": "Ecuador sur · Golfo/El Oro",
+      "lat": -3.2,
+      "lon": -80.4,
+      "radius": 360,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_az",
+      "name": "Ecuador · Azuay/intraslab",
+      "lat": -2.9,
+      "lon": -79,
+      "radius": 280,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_az",
+      "name": "Ecuador · Azuay/intraslab",
+      "lat": -2.9,
+      "lon": -79,
+      "radius": 280,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_c",
+      "name": "Ecuador centro · Manabí",
+      "lat": -1,
+      "lon": -80.4,
+      "radius": 350,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_c",
+      "name": "Ecuador centro · Manabí",
+      "lat": -1,
+      "lon": -80.4,
+      "radius": 350,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_n",
+      "name": "Ecuador norte · Esmeraldas",
+      "lat": 1,
+      "lon": -79.5,
+      "radius": 350,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ec_n",
+      "name": "Ecuador norte · Esmeraldas",
+      "lat": 1,
+      "lon": -79.5,
+      "radius": 350,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "co_p",
+      "name": "Colombia Pacífico · Nariño/Cauca",
+      "lat": 3,
+      "lon": -78,
+      "radius": 400,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "co_p",
+      "name": "Colombia Pacífico · Nariño/Cauca",
+      "lat": 3,
+      "lon": -78,
+      "radius": 400,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "co_ch",
+      "name": "Colombia · Chocó",
+      "lat": 6,
+      "lon": -77,
+      "radius": 400,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "co_ch",
+      "name": "Colombia · Chocó",
+      "lat": 6,
+      "lon": -77,
+      "radius": 400,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ven",
+      "name": "Venezuela costera",
+      "lat": 10.5,
+      "lon": -66.5,
+      "radius": 650,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 4.5,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
+    },
+    {
+      "version": "persistent-v2",
+      "zone": "ven",
+      "name": "Venezuela costera",
+      "lat": 10.5,
+      "lon": -66.5,
+      "radius": 650,
+      "start": 1798515833865,
+      "end": 1798775033865,
+      "hours": 72,
+      "target": 6.0,
+      "active": false,
+      "score_at_issue": 0.0,
+      "status": "pending",
+      "hits": []
     }
   ],
   "metrics": {
     "coincidence": 5,
     "falseAlarm": 113,
-    "omission": 147,
-    "correctNegative": 2111
+    "omission": 151,
+    "correctNegative": 2131
   }
 }
